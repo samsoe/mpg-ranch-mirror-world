@@ -45,6 +45,8 @@ import { acartiaProxy } from './acartia.js';
 import { cycloneProxy } from './cyclones.js';
 import { windProxy } from './wind.js';
 import { libraryProxy } from './library.js';
+import { mpgBigQueryProxy } from './mpgBigQuery.js';
+import { mpgTitilerProxy } from './mpgTitiler.js';
 import { layerCountsEndpoint } from './common/layerCounts.js';
 
 /**
@@ -110,6 +112,8 @@ function localProviderPlugins({
     newsProxy(),
     inaturalistProxy(),
     acartiaProxy(),
+    mpgBigQueryProxy(),
+    mpgTitilerProxy(),
     layerCountsEndpoint(countReaders),
     keySetupEndpoint(),
   ];

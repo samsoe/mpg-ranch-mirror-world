@@ -15,6 +15,61 @@
  *   buildingHeight — estimated height of landmark center above ground (meters)
  */
 export const CITY_POIS = {
+  'mpg-ranch': {
+    name: 'MPG Ranch',
+    groundElevation: 1220, // meters above WGS84 ellipsoid (Bitterroot ~975m -> Mt. Baldy ~1860m)
+    viewBounds: {
+      southwest: { lat: 46.65, lng: -114.1 },
+      northeast: { lat: 46.76, lng: -113.95 },
+    },
+    pois: [
+      {
+        name: 'Mount Baldy & MPG Ranch',
+        lat: 46.705,
+        lon: -114.022,
+        alt: 5200,
+        pitch: -28,
+        heading: 62,
+        buildingHeight: 20,
+      },
+      {
+        name: 'Bitterroot River Floodplain',
+        lat: 46.704,
+        lon: -114.058,
+        alt: 1800,
+        pitch: -26,
+        heading: 85,
+        buildingHeight: 15,
+      },
+      {
+        name: 'South Draw & Restoration Plots',
+        lat: 46.688,
+        lon: -114.028,
+        alt: 1600,
+        pitch: -30,
+        heading: 45,
+        buildingHeight: 15,
+      },
+      {
+        name: 'Mount Baldy Upper Ridge',
+        lat: 46.719,
+        lon: -113.992,
+        alt: 2200,
+        pitch: -24,
+        heading: 245,
+        buildingHeight: 20,
+      },
+      {
+        name: 'North Ranch Wildlife Corridor',
+        lat: 46.731,
+        lon: -114.035,
+        alt: 2000,
+        pitch: -28,
+        heading: 140,
+        buildingHeight: 15,
+      },
+    ],
+  },
   austin: {
     name: 'Austin',
     groundElevation: 150, // meters above WGS84 ellipsoid

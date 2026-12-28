@@ -17,6 +17,7 @@ export const UNNAMED_OUTLINED_AREA = 'the outlined area';
 // and Los Angeles, which voice results name for the analyst's region scopes.
 const PLACE_NAME_KEYS = new Map(
   [
+    msg('MPG Ranch'),
     msg('Austin'),
     msg('San Francisco'),
     msg('New York'),

@@ -52,6 +52,10 @@ export const LAYER_NAME_KEYS = Object.freeze({
   'alpr-cameras': msg('ALPR Cameras'),
   'sea-marks': msg('Sea Marks'),
   'ski-pistes': msg('Ski Pistes'),
+  'mpg-trail-cameras': msg('Trail Camera Network'),
+  'mpg-weather-soil': msg('Weather & Soil Probes'),
+  'mpg-botanical-plots': msg('Botanical & Restoration Plots'),
+  'mpg-odm-overlay': msg('ODM Drone Imagery (NDVI / CHM)'),
 });
 
 /** The layer panel's own English names, where they differ from the module's. */

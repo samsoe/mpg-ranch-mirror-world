@@ -27,6 +27,8 @@ import { createMapillarySource } from '../layers/streetLevel/providers/mapillary
 import { createReferenceSources } from '../sources/reference.js';
 import { createLocalAirQualityFieldSource } from '../layers/airQuality/fieldSource.js';
 import { createAirQualitySpotModelSource } from '../layers/airQuality/spotModel.js';
+import { createMpgRanchSource } from '../layers/mpgRanch/source.js';
+import { createMpgTitilerSource } from '../layers/mpgImagery/source.js';
 export { createReferenceSources as createStandaloneReferenceSources } from '../sources/reference.js';
 
 /**
@@ -107,6 +109,8 @@ export function createStandaloneLayerSources(
     // Same-origin /api/air-quality/model: the CAMS model's value at a spot
     // from Open-Meteo, keyless, where no station is near.
     'air-quality-model': createAirQualitySpotModelSource(),
+    'mpg-ranch': createMpgRanchSource(),
+    'mpg-titiler': createMpgTitilerSource(),
   };
   for (const name of Object.keys(overrides)) {
     if (!Object.hasOwn(defaults, name))
