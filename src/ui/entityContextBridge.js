@@ -100,6 +100,9 @@ const CARD_HELD_SELECTIONS = new Set([
   'weather-cyclones',
   // Selects through the context store; closing its card lets the site go.
   'military-installations',
+  'mpg-trail-cameras',
+  'mpg-weather-soil',
+  'mpg-botanical-plots',
 ]);
 
 /** Camera distance (m) that frames an item of each kind. */

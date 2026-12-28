@@ -63,6 +63,14 @@ export const CATALOG_SOURCE_CONTRACTS = Object.freeze({
   cables: contract(['telegeography-submarine-cables'], ['fetch']),
   transit: contract(['transit'], ['requestSnapshot', 'getHistory']),
   rail: contract(['rail'], ['requestSnapshot', 'getFeeds']),
+  'mpg-ranch': contract(
+    ['mpg-trail-cameras', 'mpg-weather-soil', 'mpg-botanical-plots'],
+    ['getStatus', 'getSnapshot', 'getH3Summary', 'getSeries'],
+  ),
+  'mpg-titiler': contract(
+    ['mpg-odm-overlay'],
+    ['getStatus', 'searchItems', 'getInfo', 'getTileTemplate', 'samplePoint'],
+  ),
 });
 
 /** An omitted provider is unavailable, never an authoritative empty dataset. */

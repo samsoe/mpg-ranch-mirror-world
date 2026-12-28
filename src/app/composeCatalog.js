@@ -40,6 +40,12 @@ import { createInfrastructureLayers } from '../data/infrastructure.js';
 import { localGeoJsonServices } from './localGeojsonServices.js';
 import { createBhoteKoshiEventLayer } from '../data/bhoteKoshiEvent.js';
 import { createBhoteKoshiLocatorLayer } from '../data/bhoteKoshiLocator.js';
+import {
+  createApplicationMpgBotanicalPlots,
+  createApplicationMpgOdmOverlay,
+  createApplicationMpgTrailCameras,
+  createApplicationMpgWeatherSoil,
+} from './layers/mpgRanch.js';
 
 /** Serialization metadata for every layer the application catalog constructs. */
 export const APPLICATION_LAYER_METADATA = Object.freeze([
@@ -298,6 +304,10 @@ export function composeApplicationCatalog({
           source: 'NASA FIRMS',
           feed: sources.firms,
         }),
+        createApplicationMpgTrailCameras({ source: sources['mpg-ranch'] }),
+        createApplicationMpgWeatherSoil({ source: sources['mpg-ranch'] }),
+        createApplicationMpgBotanicalPlots({ source: sources['mpg-ranch'] }),
+        createApplicationMpgOdmOverlay({ source: sources['mpg-titiler'] }),
       ],
       APPLICATION_LAYER_METADATA,
     );

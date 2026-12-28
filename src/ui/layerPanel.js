@@ -132,6 +132,15 @@ function lifecycleStateLabel(lifecycleState) {
 // Presentation order is independent of catalog registration and startup order.
 const PANEL_GROUPS = [
   {
+    label: msg('MPG Ranch'),
+    ids: [
+      'mpg-odm-overlay',
+      'mpg-trail-cameras',
+      'mpg-weather-soil',
+      'mpg-botanical-plots',
+    ],
+  },
+  {
     label: msg('Movement'),
     ids: [
       'satellites',
